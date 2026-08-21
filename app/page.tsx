@@ -9,18 +9,14 @@ export default function Home() {
     <div className="relative min-h-screen overflow-hidden bg-[#161616]">
       {/* Background photo */}
       <div className="absolute inset-0">
-        {/*
-          TODO: replace with the real photo from Figma
-          (annie-spratt-yrzBgqapG1I-unsplash). Drop the file at
-          public/assets/hero.jpg and point the src below at it.
-        */}
+       
         <Image
           src="/assets/placeholder.jpg"
           alt=""
           fill
           priority
           unoptimized
-          className="object-cover"
+         className="object-cover object-[70%_center] md:object-center"
         />
         <div className="absolute inset-0 bg-gradient-to-l from-black/10 via-[#161616]/70 to-[#161616]" />
       </div>
