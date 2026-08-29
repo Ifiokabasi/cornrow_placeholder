@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState } from "react";
@@ -9,39 +10,39 @@ export default function NotifyForm() {
   function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
     if (!email) return;
-    // TODO: wire up to your email/notify backend or provider (e.g. Mailchimp, Resend).
+
+    // TODO: wire up to your email/notify backend or provider
     setSubmitted(true);
   }
 
   return (
     <div className="flex flex-col gap-6">
-      <p className="text-[#b9b8b8] font-semibold text-lg md:text-[24px] tracking-[2px] md:tracking-[3px]">
-        BE THE FIRST TO SEE OUR FILMS
-      </p>
+      
 
       <form
         onSubmit={handleSubmit}
-        className="flex flex-col sm:flex-row gap-4 sm:gap-[47px]"
+        className="flex flex-col sm:flex-row gap-4 sm:gap-5"
       >
         <input
           type="email"
           required
           value={email}
           onChange={(e) => setEmail(e.target.value)}
-          placeholder="your@email.com"
+          placeholder="YOUR EMAIL"
           aria-label="Email address"
-          className="h-[80px] w-full sm:w-[376px] rounded-[10px] border-[3px] border-[#f5f5f5] bg-transparent px-6 md:px-[85px] text-[#e5e5e5] text-lg md:text-[20px] tracking-[2px] md:tracking-[2.5px] placeholder:text-[#e5e5e5] outline-none focus-visible:ring-2 focus-visible:ring-[#e8a317]"
+          className="h-[72px] w-full sm:w-[376px] rounded-[8px] border-2 border-[#f5f5f5] bg-transparent px-5 md:px-7 text-[#f5f5f5] text-base md:text-[18px] tracking-[2px] placeholder:text-[#777] outline-none transition-all duration-300 focus:border-[#e8a317] focus-visible:ring-1 focus-visible:ring-[#e8a317]"
         />
+
         <button
           type="submit"
-          className="h-[80px] w-full sm:w-auto whitespace-nowrap rounded-[10px] bg-[#b9b8b8] px-8 md:px-[85px] font-bold text-[#161616] text-lg md:text-[20px] tracking-[2px] md:tracking-[2.5px] transition-colors hover:bg-[#e8a317] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#e8a317]"
+          className="h-[72px] w-full sm:w-auto whitespace-nowrap rounded-[8px] bg-[#e8a317] px-8 md:px-12 font-bold text-[#161616] text-base md:text-[18px] tracking-[2px] transition-all duration-300 hover:bg-[#f5f5f5] hover:scale-[1.01] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#e8a317]"
         >
-          {submitted ? "THANK YOU" : "NOTIFY ME"}
+          {submitted ? "WELCOME TO CORNROW" : "JOIN CORNROW"}
         </button>
       </form>
 
-      <p className="text-[#b9b8b8] font-semibold text-base md:text-[20px] tracking-[2px] md:tracking-[2.5px]">
-        NO SPAM. JUST STORIES
+      <p className="text-[#777] font-medium text-xs md:text-sm tracking-[2px] md:tracking-[3px]">
+        STORIES WORTH TELLING. TECHNOLOGY WORTH BUILDING.
       </p>
     </div>
   );

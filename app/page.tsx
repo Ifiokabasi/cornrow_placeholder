@@ -31,13 +31,15 @@ export default function Home() {
           <main className="flex flex-col gap-14 max-w-[932px]">
             <div className="flex flex-col gap-4 md:gap-[22px]">
               <h1 className="font-bold leading-[0.95] tracking-[4px] md:tracking-[12px] text-[15vw] sm:text-6xl md:text-7xl lg:text-8xl xl:text-[96px]">
-                <span className="block text-[#e8a317]">STORIES</span>
-                <span className="block text-[#f5f5f5]">WORTH TELLING</span>
+                <span className="block text-[#e8a317]">WE TELL</span>
+                <span className="block text-[#f5f5f5]">STORIES.</span>
+                <span className="block text-[#e8a317]">WE BUILD</span>
+                <span className="block text-[#f5f5f5]">TECHNOLOGY.</span>
               </h1>
               <p className="max-w-[520px] text-[#e5e5e5] text-base md:text-[24px] leading-relaxed tracking-[-0.24px]">
-                We make films, documentaries and human stories from Africa
-                &mdash; while building the people and platforms shaping the
-                future of African storytelling.
+                Cornrow is a media technology company creating cinematic stories,
+                digital experiences and technology for the people, ideas and missions
+                shaping Africa's future.
               </p>
             </div>
 
